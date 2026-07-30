@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="pe.pcs.cursopv.presentation.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_modif"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteticket.ReporteTicketFragment"
+        android:label="@string/menu_modif"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_pdv"
+        android:name="pe.pcs.cursopv.presentation.ui.pdv.PdvFragment"
+        android:label="@string/menu_pdv"
+        tools:layout="@layout/fragment_pdv" />
+
+    <fragment
+        android:id="@+id/nav_exporta"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteticket.ExportaTicketFragment"
+        android:label="@string/exporta"
+        tools:layout="@layout/fragment_exporta_ticket" />
+
+    <fragment
+        android:id="@+id/nav_imprime"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteticket.ImprimeTicketFragment"
+        android:label="@string/menu_impticket"
+        tools:layout="@layout/fragment_imprime_ticket" />
+    <activity
+        android:id="@+id/nav_exportax"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteticket.ExportaTexto"
+        android:label="exportax"
+        tools:layout="@layout/texto_exporta" />
+
+    <fragment
+        android:id="@+id/nav_usuario"
+        android:name="pe.pcs.cursopv.presentation.ui.usuario.UsuarioFragment"
+        android:label="@string/menu_usuario"
+        tools:layout="@layout/fragment_usuario" >
+        <action
+            android:id="@+id/action_nav_usuario_to_operacionUsuarioActivity"
+            app:destination="@id/operacionUsuarioActivity" />
+    </fragment>
+    <activity
+        android:id="@+id/operacionUsuarioActivity"
+        android:name="pe.pcs.cursopv.presentation.ui.usuario.OperacionUsuarioActivity"
+        android:label="activity_operacion_usuario"
+        tools:layout="@layout/activity_operacion_usuario" >
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </activity>
+    <fragment
+        android:id="@+id/nav_cliente"
+        android:name="pe.pcs.cursopv.presentation.ui.cliente.ClienteFragment"
+        android:label="@string/menu_cliente"
+        tools:layout="@layout/fragment_cliente" >
+        <action
+            android:id="@+id/action_nav_cliente_to_operacionClienteActivity"
+            app:destination="@id/operacionClienteActivity" />
+    </fragment>
+    <activity
+        android:id="@+id/operacionClienteActivity"
+        android:name="pe.pcs.cursopv.presentation.ui.cliente.OperacionClienteActivity"
+        android:label="activity_operacion_cliente"
+        tools:layout="@layout/activity_operacion_cliente" >
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </activity>
+    <fragment
+        android:id="@+id/nav_producto"
+        android:name="pe.pcs.cursopv.presentation.ui.producto.ProductoFragment"
+        android:label="@string/menu_producto"
+        tools:layout="@layout/fragment_producto" >
+        <action
+            android:id="@+id/action_nav_producto_to_operacionProductoActivity"
+            app:destination="@id/operacionProductoActivity" />
+    </fragment>
+    <activity
+        android:id="@+id/operacionProductoActivity"
+        android:name="pe.pcs.cursopv.presentation.ui.producto.OperacionProductoActivity"
+        android:label="activity_operacion_producto"
+        tools:layout="@layout/activity_operacion_producto" >
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </activity>
+    <fragment
+        android:id="@+id/nav_acerca_de"
+        android:name="pe.pcs.cursopv.presentation.ui.acercade.AcercaDeFragment"
+        android:label="@string/menu_acerca_de"
+        tools:layout="@layout/fragment_acerca_de" />
+    <fragment
+        android:id="@+id/nav_cambiar_clave"
+        android:name="pe.pcs.cursopv.presentation.ui.cambiarclave.CambiarClaveFragment"
+        android:label="@string/menu_cambiar_clave"
+        tools:layout="@layout/fragment_cambiar_clave" />
+    <fragment
+        android:id="@+id/nav_empresa"
+        android:name="pe.pcs.cursopv.presentation.ui.empresa.EmpresaFragment"
+        android:label="@string/menu_empresa"
+        tools:layout="@layout/fragment_empresa" />
+    <fragment
+        android:id="@+id/nav_impresora"
+        android:name="pe.pcs.cursopv.presentation.ui.impresora.ImpresoraFragment"
+        android:label="@string/menu_impresora"
+        tools:layout="@layout/fragment_impresora" />
+    <fragment
+        android:id="@+id/nav_reporte_caja"
+        android:name="pe.pcs.cursopv.presentation.ui.reportecaja.ReporteCajaFragment"
+        android:label="@string/menu_reporte_caja"
+        tools:layout="@layout/fragment_reporte_caja" />
+    <fragment
+        android:id="@+id/nav_lista_precios"
+        android:name="pe.pcs.cursopv.presentation.ui.producto.ReporteListaPrecio"
+        android:label="@string/menu_lista_precios"
+        tools:layout="@layout/fragment_listaprecio" />
+    <fragment
+        android:id="@+id/nav_reporte_ticket"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteticket.ReporteTicketFragment"
+        android:label="@string/menu_reporte_ticket"
+        tools:layout="@layout/fragment_reporte_ticket" >
+        <action
+            android:id="@+id/action_nav_reporte_ticket_to_reporteDetalleTicketActivity"
+            app:destination="@id/reporteDetalleTicketActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_reporte_ventas"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteventa.ReporteventaFragment"
+        android:label="@string/menu_reporte_ventas"
+        tools:layout="@layout/fragment_reporte_venta" >
+        <action
+            android:id="@+id/action_nav_reporte_venta_to_reporteDetalleVentaActivity"
+            app:destination="@id/reporteDetalleVentaActivity" />
+    </fragment>
+
+    <activity
+        android:id="@+id/reporteDetalleTicketActivity"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteticket.ReporteDetalleTicketActivity"
+        android:label="activity_reporte_detalle_ticket"
+        tools:layout="@layout/activity_reporte_detalle_ticket" >
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </activity>
+
+    <activity
+        android:id="@+id/reporteDetalleVentaActivity"
+        android:name="pe.pcs.cursopv.presentation.ui.reporteventa.ReporteDetalleVentaActivity"
+        android:label="activity_reporte_detalle_venta"
+        tools:layout="@layout/activity_reporte_detalle_venta" >
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </activity>
+
+    <fragment
+        android:id="@+id/nav_reporte_mensual"
+        android:name="pe.pcs.cursopv.presentation.ui.reportemensual.ReporteMensualFragment"
+        android:label="@string/menu_reporte_mensual"
+        tools:layout="@layout/fragment_reporte_mensual" />
+
+
+</navigation>

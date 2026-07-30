@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class pe.pcs.cursopv.presentation.ui.login.LoginViewModel
