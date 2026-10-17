@@ -1,0 +1,6 @@
+pe.pcs.cursopv.test.app-core-1.6.1-0 /home/pedro/.gradle/caches/8.10.2/transforms/b86e457dfedf4b0c9713816c11fe1647/transformed/core-1.6.1/res
+pe.pcs.cursopv.test.app-tracing-1.2.0-1 /home/pedro/.gradle/caches/8.10.2/transforms/b9ed179e4b7470bf80168bf5f0a6a031/transformed/tracing-1.2.0/res
+pe.pcs.cursopv.test.app-androidTest-2 /media/pedro/ubu26/home/pedro/AndroidStudioProjects/pventa1/app/build/generated/res/resValues/androidTest/debug
+pe.pcs.cursopv.test.app-mergeDebugAndroidTestResources-3 /media/pedro/ubu26/home/pedro/AndroidStudioProjects/pventa1/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+pe.pcs.cursopv.test.app-mergeDebugAndroidTestResources-4 /media/pedro/ubu26/home/pedro/AndroidStudioProjects/pventa1/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+pe.pcs.cursopv.test.app-debugAndroidTest-5 /media/pedro/ubu26/home/pedro/AndroidStudioProjects/pventa1/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

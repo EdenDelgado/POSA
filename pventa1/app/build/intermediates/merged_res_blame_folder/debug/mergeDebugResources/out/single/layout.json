@@ -1,0 +1,210 @@
+[
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_buscar_cliente.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_buscar_cliente.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_producto.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_producto.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_reporte_mensual.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_reporte_mensual.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_reporte_venta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_reporte_venta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_pdv.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_pdv.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/layout_buscar.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/layout_buscar.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_main.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_main.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_usuario.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_usuario.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_impresora.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_impresora.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_venta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_venta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_detalle_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_detalle_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/dialog_cantidad.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/dialog_cantidad.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/texto_exporta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/texto_exporta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_acerca_de.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_acerca_de.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_catalogo.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_catalogo.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/dialog_numtic.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/dialog_numtic.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_operacion_cliente.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_operacion_cliente.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_reporte_detalle_venta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_reporte_detalle_venta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_exporta_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_exporta_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/layout_toolbar.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/layout_toolbar.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_catalogo.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_catalogo.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_listaprecio.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_listaprecio.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_operacion_usuario.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_operacion_usuario.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_imprime_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_imprime_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/nav_header_main.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_login.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_login.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/app_bar_main.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/app_bar_main.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/layout_editar.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/layout_editar.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_imprime_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_imprime_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_crear_cuenta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_crear_cuenta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_cambiar_clave.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_cambiar_clave.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_empresa.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_empresa.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_persona.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_persona.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/content_main.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/content_main.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_exporta_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_exporta_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_reporte_caja.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_reporte_caja.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_operacion_producto.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_operacion_producto.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/activity_reporte_detalle_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/activity_reporte_detalle_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_reporte_caja.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_reporte_caja.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_reporte_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_reporte_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_home.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/dialog_buscar_producto.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/dialog_buscar_producto.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_listaprecio.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_listaprecio.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_producto.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_producto.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_buscar_cliente.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_buscar_cliente.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_pdv_ticket.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_pdv_ticket.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_detalle_venta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_detalle_venta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/fragment_cliente.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/fragment_cliente.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/layout_editar_con_toolbar.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/layout_editar_con_toolbar.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_venta.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_venta.xml"
+    },
+    {
+        "merged": "pe.pcs.cursopv.app-mergeDebugResources-68:/layout/items_carrito.xml",
+        "source": "pe.pcs.cursopv.app-main-71:/layout/items_carrito.xml"
+    }
+]

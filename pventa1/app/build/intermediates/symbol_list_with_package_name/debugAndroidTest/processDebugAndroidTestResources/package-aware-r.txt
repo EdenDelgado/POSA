@@ -1,0 +1,3 @@
+pe.pcs.cursopv.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="none">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/baseline_shopping_cart_24"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_reporte_ticket"
+            android:icon="@drawable/baseline_receipt_24"
+            android:title="@string/menu_modif" />
+        <item
+            android:id="@+id/nav_cliente"
+            android:icon="@drawable/baseline_person_24"
+            android:title="@string/menu_cliente" />
+
+        <item
+            android:id="@+id/nav_producto"
+            android:icon="@drawable/ic_package_for_delivery"
+            android:title="@string/menu_producto" />
+        <!--item
+            android:id="@+id/nav_venta"
+            android:icon="@drawable/ic_package_for_delivery"
+            android:title="@string/ventas" /-->
+    </group>
+
+    <item android:title="@string/reportes">
+        <menu>
+            <item
+                android:id="@+id/nav_lista_precios"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:icon="@drawable/baseline_receipt_24"
+                android:title="@string/menu_lista_precios" />
+
+            <item
+                android:id="@+id/nav_reporte_ventas"
+                android:icon="@drawable/baseline_receipt_24"
+                android:title="@string/menu_reporte_ventas" />
+
+            <item
+                android:id="@+id/nav_reporte_mensual"
+                android:icon="@drawable/baseline_bar_chart_24"
+                android:title="@string/menu_reporte_mensual" />
+
+            <item
+                android:id="@+id/nav_reporte_caja"
+                android:icon="@drawable/baseline_money_24"
+                android:title="@string/menu_reporte_caja" />
+
+        </menu>
+    </item>
+
+    <item android:title="@string/app">
+        <menu>
+            <item
+                android:id="@+id/nav_exporta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:icon="@drawable/baseline_key_24"
+                android:title="@string/exporta" />
+            <item
+                android:id="@+id/nav_imprime"
+                android:icon="@drawable/baseline_print_24"
+                android:title="@string/menu_impticket" />
+            <item
+                android:id="@+id/nav_pdv"
+                android:icon="@drawable/baseline_shopping_cart_24"
+                android:title="@string/menu_pdv" />
+
+            <item
+                android:id="@+id/nav_empresa"
+                android:icon="@drawable/baseline_domain_24"
+                android:title="@string/menu_empresa" />
+
+            <item
+                android:id="@+id/nav_impresora"
+                android:icon="@drawable/baseline_print_24"
+                android:title="@string/menu_impresora" />
+
+            <item
+                android:id="@+id/nav_usuario"
+                android:icon="@drawable/baseline_badge_24"
+                android:title="@string/menu_usuario" />
+
+            <item
+                android:id="@+id/nav_cambiar_clave"
+                android:icon="@drawable/baseline_key_24"
+                android:title="@string/menu_cambiar_clave" />
+
+            <item
+                android:id="@+id/nav_acerca_de"
+                android:icon="@drawable/baseline_info_24"
+                android:title="@string/menu_acerca_de" />
+
+        </menu>
+    </item>
+
+</menu>
